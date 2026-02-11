@@ -1,0 +1,474 @@
+/* .n1 {
+    background-position: center;
+    color: aliceblue;
+    background-image: url(../emages/5809955609271536452.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+h2 {
+    color: brown;
+} */
+/* body {
+    background: #222;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    width: 250px;
+    background: #fff;
+    padding: 20px;
+    margin: 50px auto;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #0005;
+}
+
+.card img {
+    width: 120px;
+    border-radius: 50%;
+}
+
+.card button {
+    padding: 10px 20px;
+    margin-top: 15px;
+    border: none;
+    background: #0099ff;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+} */
+#mm {
+    /* color: aliceblue;
+    background-color: brown;
+    background-image: url(../emages/5816830245590911298.jpg);
+    width: 200px;
+    background-repeat: no-repeat;
+    background-position: center center;
+    width: 1000px;
+    padding: 50% 50% 50% 50%; */
+    padding: 10px;
+    color: aliceblue;
+    background-color: black;
+    margin: auto;
+    width: 95%;
+    border-width: 6px;
+    border-color: red rgb(9, 252, 9) blue yellow;
+    border-style: solid;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+h1 {
+    color: rgb(255, 0, 0);
+    text-align: center;
+}
+
+figcaption {
+    color: darkmagenta;
+}
+
+.namber {
+    margin-left: 10%;
+    position: relative;
+    right: 30px;
+    bottom: -8px;
+    border: 7px solid;
+    height: 282px;
+}
+
+.Four {
+    color: rgb(65, 65, 60);
+    border-bottom: 2px rgb(65, 65, 60) solid;
+    position: absolute;
+    bottom: 159px;
+    right: 0px;
+    width: 41%;
+}
+
+.Three {
+    color: green;
+    border-bottom: 2px green solid;
+    position: absolute;
+    bottom: 107px;
+    right: 0px;
+    width: 48%;
+}
+
+.Two {
+    color: blue;
+    border-bottom: 2px blue solid;
+    position: absolute;
+    bottom: 54px;
+    right: 0px;
+    width: 56%;
+}
+
+.One {
+    color: red;
+    border-bottom: 2px red solid;
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    width: 63%;
+}
+
+
+.One,
+.Two,
+.Three,
+.Four {
+    padding: 15px 14px 5px;
+    margin: 12px 10px;
+    background-color: #faf5f5;
+    height: 30px;
+}
+
+.The-First-Ones {
+    text-align: center;
+    background-color: #adadad;
+    margin: 20px;
+    padding: 24px;
+    position: relative;
+    top: 3px;
+    height: 332px;
+    overflow: hidden;
+    border: 4px black solid;
+}
+
+.The-First-Ones h1 {
+    text-align: center;
+    position: relative;
+    top: -19px;
+    border: 9px dashed;
+    border-color: red;
+    display: inline;
+    padding: 6px;
+    color: black;
+}
+
+.First,
+.second,
+.Third {
+    background-color: black;
+    font-size: 25px;
+    margin: 12PX;
+    width: 20%;
+
+}
+
+.First {
+    position: relative;
+    bottom: 0px;
+    position: absolute;
+    left: 43%;
+    height: 185px;
+    color: gold;
+    width: 131px;
+}
+
+.second {
+    bottom: 0px;
+    position: absolute;
+    left: 34%;
+    height: 122px;
+    color: silver;
+    width: 114px;
+}
+
+.Third {
+    position: relative;
+    bottom: 0px;
+    position: absolute;
+    left: 53%;
+    height: 81px;
+    color: brown;
+    width: 112px;
+}
+
+table {
+    width: 70%;
+    background-color: #ccc;
+    border-spacing: 0px;
+}
+
+table td {
+    background-color: #eee;
+    padding: 13px;
+    border: 1px #e1d8d8 solid;
+}
+
+table thead td {
+    background-color: #ff0101;
+    color: #fff;
+    font-weight: bold;
+    text-align: center;
+    border-color: #f00808;
+}
+
+.mm-t {
+    width: 400px;
+    height: 400px;
+    display: flex;
+    background: linear-gradient(136deg, #660000 50%, #cfcccc 50%);
+    margin: 30px auto;
+    border-radius: 50%;
+    border: red 1px solid;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    flex-direction: column;
+    padding: 20px;
+    box-shadow: 0px 0px 18px 13px #413737;
+}
+
+
+.mm-t form {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+}
+
+.mm-t input {
+    margin: 12px 15px;
+    padding: 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.mm-t input[type=submit] {
+    background: #660000;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+    width: 30%;
+    margin: auto;
+    initial-value: ;
+}
+
+.mm-t input[type=submit]:hover {
+    background: blue;
+}
+
+
+.mm-t h2 {
+    color: #fff;
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+.mo-1 {
+    margin: 20px 0;
+    padding: 30px;
+    background-color: #EEE;
+    text-shadow: 5px -4px 14px #660000;
+    word-spacing: 5px;
+    letter-spacing: 2px;
+    border: 3px red solid;
+    border-radius: 10px;
+    height: 80px;
+    line-height: 1.6;
+    text-transform: uppercase;
+    width: 70%;
+    overflow: auto;
+}
+
+.parent {
+    background-color: red;
+    padding: 10px;
+}
+
+.parent div {
+    background-color: #cfcccc;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 25%;
+    float: left;
+}
+
+.clear {
+    clear: both;
+}
+
+.namber-2 {
+    background-color: #eee;
+    width: 600px;
+    display: flex;
+    margin: 20px auto;
+    padding: 22px;
+    flex-wrap: wrap;
+}
+
+.namber-2 div {
+    background-color: #931717;
+    width: 25%;
+    color: white;
+    padding: 22px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.ff {
+    background-color: #eee;
+    margin: 12px auto;
+    padding: 20px;
+    width: 800px;
+    display: flex;
+}
+
+.kk {
+    background-color: #f00;
+    color: wheat;
+    padding: 20px;
+    width: 100px;
+    text-align: center;
+    margin-right: 5px;
+}
+
+.div {
+    background-color: #eee;
+    position: relative;
+    width: 800px;
+    height: 300px;
+    margin: auto;
+    background-image: linear-gradient(45deg, black, #e2e2e2);
+    font-size: xx-large;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    text-shadow: 8px -1px 10px black;
+}
+
+.div::after {
+    content: "";
+    position: absolute;
+    top: 0dvh;
+    width: 100%;
+    height: 8px;
+    left: 0px;
+    background-image: linear-gradient(to left, yellow, #0e80a3, red 30%, red 60%, green, blue 80%);
+
+}
+
+.div h2 {
+    background-image: url(../emages/5809955609271536453.jpg);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 54px;
+    opacity: 0;
+    transform: translateX(-200%);
+    animation: reveal 1.5s ease-out forwards;
+    /* transform: translateY(100%); */
+}
+
+@keyframes reveal {
+
+    to {
+        transform: translatex(0);
+        opacity: 1;
+
+    }
+}
+
+.nn {
+    margin: auto;
+    background-color: #eee;
+    width: 800px;
+    height: 500px;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    grid-template-rows: auto auto auto;
+    justify-content: space-between;
+    align-content: space-between;
+}
+
+.nn div {
+    padding: 14px;
+    color: white;
+    background-color: red;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.حماصا {
+    width: 100%;
+    height: 600px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+.حماصا .كيلوا {
+    width: 250px;
+    height: 250px;
+    background-color: #eee;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.حماصا .كيلوا .موحو {
+    width: 90%;
+    height: 90%;
+    background-color: red;
+    opacity: .7;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 10px;
+    transform-origin: 50% 50%;
+    transform: rotate(50deg);
+
+}
+
+.حماصا .img {
+    background-size: cover;
+    overflow: hidden;
+    position: absolute;
+      width: 250px;
+      height: 200px;
+    top: 0;
+    left: 10px;
+
+}
+
+.img img{
+    transition: .3s;
+    height: 190px;
+    opacity: .8;
+
+}
+.img:hover img{
+    transform: rotate(30deg) scale(1.3);
+    opacity:1;
+}
+.كيلوا .origin{
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border-radius: 50%;
+    left: 50%;
+    top:50%;
+    /* transform: translate(-50% ,-50%); */
+}
+.كيلوا .origin:hover{
+    /* transform: translate(33% ,33%); */
+     transform: translate(-50% ,-50%);
+}
